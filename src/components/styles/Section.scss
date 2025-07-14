@@ -1,0 +1,26 @@
+.section{
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(45deg, rgba(11, 141, 228,0.77), rgba(226, 87, 36, 0.562));
+    overflow: hidden;
+}
+
+.section__container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 2.5rem;
+}
+
+.section__img img{
+    margin-top: 1rem;
+    width: 520px;
+    height: 600px;
+    padding: 10px;
+    object-fit: cover;
+}
+
+.section__content{
+    margin: 0 auto;
+
+}
