@@ -15,7 +15,7 @@ const Contact=()=>{
                 <input type="text" placeholder='Name' />
                 <input type="text" placeholder='Email' />
                 <input type="text" placeholder='Message' className='message' />
-                <button>Send</button>
+                <button>Send MESSAGE FEATURES</button>
                 
             </div>
 
